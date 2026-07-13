@@ -65,4 +65,4 @@ services:
 
 networks:
   aniket-network:
-    driver: overlay
+    driver: bridge
